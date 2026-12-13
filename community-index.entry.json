@@ -7,8 +7,8 @@
   "version": "0.1.2",
   "author": "PallasBot",
   "homepage": "https://github.com/TogetsuDo/Pallas-Plugin-Prts",
-  "icon": "https://raw.githubusercontent.com/TogetsuDo/Pallas-Plugin-Prts/main/assets/icon.svg",
-  "cover": "https://raw.githubusercontent.com/TogetsuDo/Pallas-Plugin-Prts/main/assets/cover.svg",
+  "icon": "https://raw.githubusercontent.com/TogetsuDo/Pallas-Plugin-Prts/main/assets/icon.png",
+  "cover": "https://raw.githubusercontent.com/TogetsuDo/Pallas-Plugin-Prts/main/assets/cover.png",
   "tags": [
     "AI",
     "知识库",
